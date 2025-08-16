@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Check the document page loading in all servers">
+    <test name="1V">
+     <parameter name="servers" value="Server 1V"></parameter>
+         <classes>
+             <class name="testCases.LawDocPage"/>
+          </classes>
+     </test>
+     <test name="2V">
+     <parameter name="servers" value="Server 2V"></parameter>
+         <classes>
+             <class name="testCases.LawDocPage"/>
+          </classes>
+     </test>
+     <test name="3V">
+     <parameter name="servers" value="Server 3V"></parameter>
+         <classes>
+             <class name="testCases.LawDocPage"/>
+          </classes>
+     </test>
+    <test name="6V">
+    <parameter name="servers" value="Server 6V"></parameter>
+         <classes>
+             <class name="testCases.DocumentPage"/>
+          </classes>
+     </test>
+     <test name="7V">
+     <parameter name="servers" value="Server 7V"></parameter>
+         <classes>
+             <class name="testCases.DocumentPage"/>
+          </classes>
+     </test>
+     <test name="8V">
+     <parameter name="servers" value="Server 8V"></parameter>
+         <classes>
+             <class name="testCases.DocumentPage"/>
+          </classes>
+     </test>
+     <test name="9V">
+     <parameter name="servers" value="Server 9V"></parameter>
+         <classes>
+             <class name="testCases.DocumentPage"/>
+          </classes>
+     </test>
+     <test name="10V">
+     <parameter name="servers" value="Server 10V"></parameter>
+         <classes>
+             <class name="testCases.DocumentPage"/>
+          </classes>
+     </test>
+     <test name="11V">
+     <parameter name="servers" value="Server 11V"></parameter>
+         <classes>
+             <class name="testCases.DocumentPage"/>
+          </classes>
+     </test><test name="13V">
+     <parameter name="servers" value="Server 13V"></parameter>
+         <classes>
+             <class name="testCases.DocumentPage"/>
+          </classes>
+     </test>
+     
+</suite> <!-- Suite -->

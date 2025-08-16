@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="17" passed="17" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-12T17:49:15 IST" name="Check the document page loading in all servers" finished-at="2025-08-12T17:59:15 IST" duration-ms="599502">
+    <groups>
+    </groups>
+    <test started-at="2025-08-12T17:49:15 IST" name="1V" finished-at="2025-08-12T17:52:02 IST" duration-ms="166903">
+      <class name="testCases.LawDocPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.LawDocPage@5ffead27]" started-at="2025-08-12T17:49:15 IST" name="url" finished-at="2025-08-12T17:51:35 IST" duration-ms="139510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="lawLog(java.lang.String)[pri:0, instance:testCases.LawDocPage@5ffead27]" started-at="2025-08-12T17:51:35 IST" name="lawLog" finished-at="2025-08-12T17:52:02 IST" duration-ms="27347" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 1V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lawLog -->
+      </class> <!-- testCases.LawDocPage -->
+    </test> <!-- 1V -->
+    <test started-at="2025-08-12T17:52:02 IST" name="2V" finished-at="2025-08-12T17:54:21 IST" duration-ms="138216">
+      <class name="testCases.LawDocPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.LawDocPage@6069db50]" started-at="2025-08-12T17:52:02 IST" name="url" finished-at="2025-08-12T17:52:07 IST" duration-ms="4571" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="lawLog(java.lang.String)[pri:0, instance:testCases.LawDocPage@6069db50]" started-at="2025-08-12T17:52:07 IST" name="lawLog" finished-at="2025-08-12T17:54:21 IST" duration-ms="133640" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 2V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lawLog -->
+      </class> <!-- testCases.LawDocPage -->
+    </test> <!-- 2V -->
+    <test started-at="2025-08-12T17:54:21 IST" name="3V" finished-at="2025-08-12T17:54:54 IST" duration-ms="33806">
+      <class name="testCases.LawDocPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.LawDocPage@67c27493]" started-at="2025-08-12T17:54:21 IST" name="url" finished-at="2025-08-12T17:54:27 IST" duration-ms="6555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="lawLog(java.lang.String)[pri:0, instance:testCases.LawDocPage@67c27493]" started-at="2025-08-12T17:54:27 IST" name="lawLog" finished-at="2025-08-12T17:54:54 IST" duration-ms="27248" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 3V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lawLog -->
+      </class> <!-- testCases.LawDocPage -->
+    </test> <!-- 3V -->
+    <test started-at="2025-08-12T17:54:54 IST" name="6V" finished-at="2025-08-12T17:55:34 IST" duration-ms="40066">
+      <class name="testCases.DocumentPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.DocumentPage@40a4337a]" started-at="2025-08-12T17:54:54 IST" name="url" finished-at="2025-08-12T17:55:08 IST" duration-ms="13267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="findServer(java.lang.String)[pri:0, instance:testCases.DocumentPage@40a4337a]" started-at="2025-08-12T17:55:08 IST" name="findServer" finished-at="2025-08-12T17:55:12 IST" duration-ms="3967" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 6V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findServer -->
+        <test-method signature="log_Doc(java.lang.String,java.lang.String)[pri:0, instance:testCases.DocumentPage@40a4337a]" started-at="2025-08-12T17:55:12 IST" name="log_Doc" data-provider="timerCreds" finished-at="2025-08-12T17:55:34 IST" duration-ms="22297" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[lock@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- log_Doc -->
+      </class> <!-- testCases.DocumentPage -->
+    </test> <!-- 6V -->
+    <test started-at="2025-08-12T17:55:34 IST" name="7V" finished-at="2025-08-12T17:56:22 IST" duration-ms="47939">
+      <class name="testCases.DocumentPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.DocumentPage@1165b38]" started-at="2025-08-12T17:55:34 IST" name="url" finished-at="2025-08-12T17:55:48 IST" duration-ms="13869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="findServer(java.lang.String)[pri:0, instance:testCases.DocumentPage@1165b38]" started-at="2025-08-12T17:55:48 IST" name="findServer" finished-at="2025-08-12T17:56:03 IST" duration-ms="14721" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 7V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findServer -->
+        <test-method signature="log_Doc(java.lang.String,java.lang.String)[pri:0, instance:testCases.DocumentPage@1165b38]" started-at="2025-08-12T17:56:03 IST" name="log_Doc" data-provider="timerCreds" finished-at="2025-08-12T17:56:22 IST" duration-ms="19325" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[lock@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- log_Doc -->
+      </class> <!-- testCases.DocumentPage -->
+    </test> <!-- 7V -->
+    <test started-at="2025-08-12T17:56:22 IST" name="8V" finished-at="2025-08-12T17:56:52 IST" duration-ms="29408">
+      <class name="testCases.DocumentPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.DocumentPage@5542c4ed]" started-at="2025-08-12T17:56:22 IST" name="url" finished-at="2025-08-12T17:56:33 IST" duration-ms="11003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="findServer(java.lang.String)[pri:0, instance:testCases.DocumentPage@5542c4ed]" started-at="2025-08-12T17:56:33 IST" name="findServer" finished-at="2025-08-12T17:56:33 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 8V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findServer -->
+        <test-method signature="log_Doc(java.lang.String,java.lang.String)[pri:0, instance:testCases.DocumentPage@5542c4ed]" started-at="2025-08-12T17:56:33 IST" name="log_Doc" data-provider="timerCreds" finished-at="2025-08-12T17:56:52 IST" duration-ms="18362" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[lock@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- log_Doc -->
+      </class> <!-- testCases.DocumentPage -->
+    </test> <!-- 8V -->
+    <test started-at="2025-08-12T17:56:52 IST" name="9V" finished-at="2025-08-12T17:57:37 IST" duration-ms="45194">
+      <class name="testCases.DocumentPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.DocumentPage@dd05255]" started-at="2025-08-12T17:56:52 IST" name="url" finished-at="2025-08-12T17:57:06 IST" duration-ms="13751" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="findServer(java.lang.String)[pri:0, instance:testCases.DocumentPage@dd05255]" started-at="2025-08-12T17:57:06 IST" name="findServer" finished-at="2025-08-12T17:57:12 IST" duration-ms="6638" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 9V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findServer -->
+        <test-method signature="log_Doc(java.lang.String,java.lang.String)[pri:0, instance:testCases.DocumentPage@dd05255]" started-at="2025-08-12T17:57:12 IST" name="log_Doc" data-provider="timerCreds" finished-at="2025-08-12T17:57:37 IST" duration-ms="24783" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[lock@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- log_Doc -->
+      </class> <!-- testCases.DocumentPage -->
+    </test> <!-- 9V -->
+    <test started-at="2025-08-12T17:57:37 IST" name="10V" finished-at="2025-08-12T17:58:08 IST" duration-ms="30645">
+      <class name="testCases.DocumentPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.DocumentPage@3fc2959f]" started-at="2025-08-12T17:57:37 IST" name="url" finished-at="2025-08-12T17:57:48 IST" duration-ms="11453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="findServer(java.lang.String)[pri:0, instance:testCases.DocumentPage@3fc2959f]" started-at="2025-08-12T17:57:48 IST" name="findServer" finished-at="2025-08-12T17:57:48 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 10V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findServer -->
+        <test-method signature="log_Doc(java.lang.String,java.lang.String)[pri:0, instance:testCases.DocumentPage@3fc2959f]" started-at="2025-08-12T17:57:49 IST" name="log_Doc" data-provider="timerCreds" finished-at="2025-08-12T17:58:08 IST" duration-ms="19151" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[lock@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- log_Doc -->
+      </class> <!-- testCases.DocumentPage -->
+    </test> <!-- 10V -->
+    <test started-at="2025-08-12T17:58:08 IST" name="11V" finished-at="2025-08-12T17:58:41 IST" duration-ms="33677">
+      <class name="testCases.DocumentPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.DocumentPage@682b2fa]" started-at="2025-08-12T17:58:08 IST" name="url" finished-at="2025-08-12T17:58:17 IST" duration-ms="9466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="findServer(java.lang.String)[pri:0, instance:testCases.DocumentPage@682b2fa]" started-at="2025-08-12T17:58:17 IST" name="findServer" finished-at="2025-08-12T17:58:23 IST" duration-ms="6122" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 11V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findServer -->
+        <test-method signature="log_Doc(java.lang.String,java.lang.String)[pri:0, instance:testCases.DocumentPage@682b2fa]" started-at="2025-08-12T17:58:23 IST" name="log_Doc" data-provider="timerCreds" finished-at="2025-08-12T17:58:41 IST" duration-ms="18066" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[lock@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- log_Doc -->
+      </class> <!-- testCases.DocumentPage -->
+    </test> <!-- 11V -->
+    <test started-at="2025-08-12T17:58:41 IST" name="13V" finished-at="2025-08-12T17:59:15 IST" duration-ms="33541">
+      <class name="testCases.DocumentPage">
+        <test-method is-config="true" signature="url()[pri:0, instance:testCases.DocumentPage@662ac478]" started-at="2025-08-12T17:58:41 IST" name="url" finished-at="2025-08-12T17:58:50 IST" duration-ms="8999" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- url -->
+        <test-method signature="findServer(java.lang.String)[pri:0, instance:testCases.DocumentPage@662ac478]" started-at="2025-08-12T17:58:50 IST" name="findServer" finished-at="2025-08-12T17:58:55 IST" duration-ms="4691" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Server 13V]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- findServer -->
+        <test-method signature="log_Doc(java.lang.String,java.lang.String)[pri:0, instance:testCases.DocumentPage@662ac478]" started-at="2025-08-12T17:58:55 IST" name="log_Doc" data-provider="timerCreds" finished-at="2025-08-12T17:59:15 IST" duration-ms="19829" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[lock@mailinator.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- log_Doc -->
+      </class> <!-- testCases.DocumentPage -->
+    </test> <!-- 13V -->
+  </suite> <!-- Check the document page loading in all servers -->
+</testng-results>
